@@ -75,9 +75,9 @@ pip install numpy pandas matplotlib scikit-learn joblib
 
 ### How to Run
 
-- Put the dataset in: data/raw/Advertising Budget and Sales.csv
+- Put the dataset in: *data/raw/Advertising Budget and Sales.csv*
 
-- Open the notebook: notebooks/marketing-sales-prediction-mlr.ipynb
+- Open the notebook: *notebooks/marketing-sales-prediction-mlr.ipynb*
 
 - Run cells top-to-bottom.
 
