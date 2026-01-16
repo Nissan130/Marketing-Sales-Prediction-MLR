@@ -3,7 +3,7 @@
 This project predicts **Sales** based on advertising budgets using **Multiple Linear Regression**.
 
 ## Dataset
-File: `Advertising Budget and Sales.csv`
+Download link: [Advertising Budget and Sales](https://www.kaggle.com/datasets/yasserh/advertising-sales-dataset?resource=download)
 
 Features (inputs):
 - TV budget
@@ -69,7 +69,9 @@ Install these Python packages:
 - joblib
 
 #### Install
-``` pip install numpy pandas matplotlib scikit-learn joblib ```
+``` text
+pip install numpy pandas matplotlib scikit-learn joblib 
+```
 
 ### How to Run
 
